@@ -3,7 +3,7 @@
 * The full waveform modes are in the form
            $$h^{\ell m} =\frac{8 G M nu}{c^2 R} \sqrt{\frac{\pi}{5}} x e^{-i m \Psi} H^{\ell m}$$
 
->  where, $$G$$ is the universal gravitational constant, $$c$$ is the speed of light, $$M$$ is the total mass of the system, $$R$$ is the distance to the source.
+>  where, $G$ is the universal gravitational constant, $c$ is the speed of light, $M$ is the total mass of the system, $R$ is the distance to the source.
 >  nu : Symmetric mass ratio.
 >  chiaZ : z-component of the symmetric combination of dimensionless spins. 
 >  chisZ : z-component of the anti-symmetric combination of dimensionless spins. 
